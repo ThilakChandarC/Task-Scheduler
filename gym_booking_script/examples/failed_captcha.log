@@ -1,0 +1,13 @@
+{"ts": "2026-11-26T00:26:24.151+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "run.start", "version": "1.0.0", "pid": 5009, "target_date": "2026-11-28", "preferred": "19:00", "fallback": "20:30", "dry_run": false, "prewarm": false, "execution_time": "2026-11-26T00:26:24.150+01:00"}
+{"ts": "2026-11-26T00:26:24.155+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "attempt.start", "attempt": 1}
+{"ts": "2026-11-26T00:26:24.587+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "browser.launched", "ms": 431, "headless": true, "channel": "chrome", "persistent": false}
+{"ts": "2026-11-26T00:26:24.660+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "page.loaded", "ms": 72, "reload": false, "status": 200}
+{"ts": "2026-11-26T00:26:24.665+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "release.detected", "polls": 0, "slots": ["08:30", "10:00", "11:30", "13:00", "14:30", "16:00", "17:30", "19:00", "20:30"]}
+{"ts": "2026-11-26T00:26:24.665+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "slot.selected", "time": "19:00", "fallback": false, "data_date_time": 1795888800000}
+{"ts": "2026-11-26T00:26:24.746+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "dialog.validated", "date": "2026-11-28", "time": "19:00"}
+{"ts": "2026-11-26T00:26:24.843+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "form.filled", "email": "t***@gmail.com", "fields": 4}
+{"ts": "2026-11-26T00:26:24.844+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "booking.claimed", "time": "19:00"}
+{"ts": "2026-11-26T00:26:24.872+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "booking.click"}
+{"ts": "2026-11-26T00:26:24.985+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "artifact.screenshot", "file": "20261126-002624-1331f31a4021-captcha.png"}
+{"ts": "2026-11-26T00:26:24.985+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "booking.outcome", "outcome": "NOT_SUBMITTED", "reason": "CAPTCHA challenge shown - not solved automatically; book manually", "elapsed_ms": 140}
+{"ts": "2026-11-26T00:26:25.067+01:00", "level": "INFO", "run_id": "1331f31a4021", "event": "run.finish", "status": "FAILED", "booked_time": null, "fallback_used": false, "reference": null, "error": "CAPTCHA challenge shown - not solved automatically; book manually", "ms": 916}

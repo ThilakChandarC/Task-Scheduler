@@ -1,0 +1,7 @@
+{"ts": "2026-11-26T00:26:11.949+01:00", "level": "INFO", "run_id": "4291032723c1", "event": "run.start", "version": "1.0.0", "pid": 4772, "target_date": "2026-11-28", "preferred": "19:00", "fallback": "20:30", "dry_run": false, "prewarm": false, "execution_time": "2026-11-26T00:26:11.949+01:00"}
+{"ts": "2026-11-26T00:26:11.953+01:00", "level": "INFO", "run_id": "4291032723c1", "event": "attempt.start", "attempt": 1}
+{"ts": "2026-11-26T00:26:12.419+01:00", "level": "INFO", "run_id": "4291032723c1", "event": "browser.launched", "ms": 466, "headless": true, "channel": "chrome", "persistent": false}
+{"ts": "2026-11-26T00:26:12.498+01:00", "level": "INFO", "run_id": "4291032723c1", "event": "page.loaded", "ms": 78, "reload": false, "status": 200}
+{"ts": "2026-11-26T00:26:12.502+01:00", "level": "INFO", "run_id": "4291032723c1", "event": "release.detected", "polls": 0, "slots": ["08:30", "10:00", "11:30", "13:00", "14:30", "16:00", "17:30"]}
+{"ts": "2026-11-26T00:26:12.502+01:00", "level": "INFO", "run_id": "4291032723c1", "event": "availability.none", "detail": "Neither 19:00 nor 20:30 is available on 2026-11-28 (offered: 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30)"}
+{"ts": "2026-11-26T00:26:12.578+01:00", "level": "INFO", "run_id": "4291032723c1", "event": "run.finish", "status": "NO_AVAILABILITY", "booked_time": null, "fallback_used": false, "reference": null, "error": "Neither 19:00 nor 20:30 is available on 2026-11-28 (offered: 08:30, 10:00, 11:30, 13:00, 14:30, 16:00, 17:30)", "ms": 629}

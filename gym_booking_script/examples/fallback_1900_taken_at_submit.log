@@ -1,0 +1,22 @@
+{"ts": "2026-11-26T00:26:08.934+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "run.start", "version": "1.0.0", "pid": 4649, "target_date": "2026-11-28", "preferred": "19:00", "fallback": "20:30", "dry_run": false, "prewarm": false, "execution_time": "2026-11-26T00:26:08.934+01:00"}
+{"ts": "2026-11-26T00:26:08.939+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "attempt.start", "attempt": 1}
+{"ts": "2026-11-26T00:26:09.331+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "browser.launched", "ms": 391, "headless": true, "channel": "chrome", "persistent": false}
+{"ts": "2026-11-26T00:26:09.402+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "page.loaded", "ms": 70, "reload": false, "status": 200}
+{"ts": "2026-11-26T00:26:09.405+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "release.detected", "polls": 0, "slots": ["08:30", "10:00", "11:30", "13:00", "14:30", "16:00", "17:30", "19:00", "20:30"]}
+{"ts": "2026-11-26T00:26:09.405+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "slot.selected", "time": "19:00", "fallback": false, "data_date_time": 1795888800000}
+{"ts": "2026-11-26T00:26:09.458+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "dialog.validated", "date": "2026-11-28", "time": "19:00"}
+{"ts": "2026-11-26T00:26:09.564+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "form.filled", "email": "t***@gmail.com", "fields": 4}
+{"ts": "2026-11-26T00:26:09.565+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "booking.claimed", "time": "19:00"}
+{"ts": "2026-11-26T00:26:09.589+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "booking.click"}
+{"ts": "2026-11-26T00:26:09.888+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "booking.outcome", "outcome": "UNAVAILABLE", "reason": "page reported the slot is no longer available", "elapsed_ms": 323}
+{"ts": "2026-11-26T00:26:09.889+01:00", "level": "WARNING", "run_id": "16ac802d5389", "event": "slot.unavailable", "time": "19:00", "reason": "page reported the slot is no longer available"}
+{"ts": "2026-11-26T00:26:09.959+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "page.loaded", "ms": 53, "reload": true, "status": 200}
+{"ts": "2026-11-26T00:26:09.962+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "slot.selected", "time": "20:30", "fallback": true, "data_date_time": 1795894200000}
+{"ts": "2026-11-26T00:26:10.014+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "dialog.validated", "date": "2026-11-28", "time": "20:30"}
+{"ts": "2026-11-26T00:26:10.079+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "form.filled", "email": "t***@gmail.com", "fields": 4}
+{"ts": "2026-11-26T00:26:10.080+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "booking.claimed", "time": "20:30"}
+{"ts": "2026-11-26T00:26:10.121+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "booking.click"}
+{"ts": "2026-11-26T00:26:10.425+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "booking.outcome", "outcome": "CONFIRMED", "reason": "confirmation shown", "elapsed_ms": 345}
+{"ts": "2026-11-26T00:26:10.473+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "artifact.screenshot", "file": "20261126-002610-16ac802d5389-confirmation.png"}
+{"ts": "2026-11-26T00:26:10.474+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "booking.confirmed", "time": "20:30", "fallback": true, "reference": "LOCAL-20261128-2030-16AC80"}
+{"ts": "2026-11-26T00:26:10.597+01:00", "level": "INFO", "run_id": "16ac802d5389", "event": "run.finish", "status": "SUCCESS", "booked_time": "20:30", "fallback_used": true, "reference": "LOCAL-20261128-2030-16AC80", "error": null, "ms": 1662}

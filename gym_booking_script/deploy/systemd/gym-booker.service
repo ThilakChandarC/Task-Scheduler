@@ -1,0 +1,40 @@
+[Unit]
+Description=Gym slot booker - books today+2 at 19:00 (fallback 20:30)
+Documentation=file:///opt/gym-booker/README.md
+Wants=network-online.target time-sync.target
+After=network-online.target time-sync.target
+
+[Service]
+Type=oneshot
+User=gymbooker
+Group=gymbooker
+WorkingDirectory=/opt/gym-booker
+Environment=PYTHONUNBUFFERED=1
+Environment=HOME=/opt/gym-booker/data
+Environment=PLAYWRIGHT_BROWSERS_PATH=/opt/gym-booker/ms-playwright
+# Optional secrets (e.g. GYM_BOOKER_IMAP_PASSWORD=...), file mode 0600
+EnvironmentFile=-/etc/gym-booker/secrets.env
+ExecStart=/opt/gym-booker/.venv/bin/python /opt/gym-booker/booker.py --config /opt/gym-booker/config.toml run
+
+# The result JSON contains the customer's details, so keep it out of the
+# journal. It is also appended to /opt/gym-booker/data/results.jsonl.
+# Redacted JSON log lines (stderr) go to the journal.
+StandardOutput=null
+StandardError=journal
+
+# Exit codes: 0 = SUCCESS / ALREADY_BOOKED / NO_AVAILABILITY,
+# 1 = FAILED, 2 = VERIFY_REQUIRED (unit shows as failed -> easy to alert on).
+TimeoutStartSec=10min
+KillSignal=SIGTERM
+Nice=-5
+
+# Hardening (compatible with Playwright's Chromium). If Chromium fails to
+# start on your distribution, comment this block out first.
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/opt/gym-booker/data
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes

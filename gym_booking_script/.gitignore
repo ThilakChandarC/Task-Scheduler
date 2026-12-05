@@ -1,0 +1,7 @@
+.venv/
+data/
+__pycache__/
+.pytest_cache/
+# contains personal data - the GitHub workflow generates its own from secrets
+config.toml
+examples/*.json

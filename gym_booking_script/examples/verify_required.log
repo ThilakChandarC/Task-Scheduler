@@ -1,0 +1,14 @@
+{"ts": "2026-11-26T00:26:13.914+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "run.start", "version": "1.0.0", "pid": 4889, "target_date": "2026-11-28", "preferred": "19:00", "fallback": "20:30", "dry_run": false, "prewarm": false, "execution_time": "2026-11-26T00:26:13.914+01:00"}
+{"ts": "2026-11-26T00:26:13.920+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "attempt.start", "attempt": 1}
+{"ts": "2026-11-26T00:26:14.330+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "browser.launched", "ms": 410, "headless": true, "channel": "chrome", "persistent": false}
+{"ts": "2026-11-26T00:26:14.401+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "page.loaded", "ms": 70, "reload": false, "status": 200}
+{"ts": "2026-11-26T00:26:14.404+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "release.detected", "polls": 0, "slots": ["08:30", "10:00", "11:30", "13:00", "14:30", "16:00", "17:30", "19:00", "20:30"]}
+{"ts": "2026-11-26T00:26:14.405+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "slot.selected", "time": "19:00", "fallback": false, "data_date_time": 1795888800000}
+{"ts": "2026-11-26T00:26:14.460+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "dialog.validated", "date": "2026-11-28", "time": "19:00"}
+{"ts": "2026-11-26T00:26:14.538+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "form.filled", "email": "t***@gmail.com", "fields": 4}
+{"ts": "2026-11-26T00:26:14.539+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "booking.claimed", "time": "19:00"}
+{"ts": "2026-11-26T00:26:14.570+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "booking.click"}
+{"ts": "2026-11-26T00:26:22.655+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "booking.outcome", "outcome": "UNCERTAIN", "reason": "no confirmation or error within 8s", "elapsed_ms": 8115}
+{"ts": "2026-11-26T00:26:22.712+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "artifact.screenshot", "file": "20261126-002622-048c2059c3df-uncertain.png"}
+{"ts": "2026-11-26T00:26:22.712+01:00", "level": "WARNING", "run_id": "048c2059c3df", "event": "booking.uncertain", "time": "19:00", "reason": "no confirmation or error within 8s"}
+{"ts": "2026-11-26T00:26:22.810+01:00", "level": "INFO", "run_id": "048c2059c3df", "event": "run.finish", "status": "VERIFY_REQUIRED", "booked_time": "19:00", "fallback_used": false, "reference": null, "error": "Submitted 19:00 but the outcome could not be verified (no confirmation or error within 8s). Fallback NOT attempted to avoid a same-day double booking. Check the confirmation e-mail, then run: python booker.py resolve --date 2026-11-28 --status CONFIRMED (or REJECTED)", "ms": 8896}

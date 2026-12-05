@@ -1,0 +1,16 @@
+[Unit]
+Description=Run the gym slot booker daily at 00:00:01 Europe/Berlin
+
+[Timer]
+# Wall-clock time in Europe/Berlin: stays at 00:00:01 through CET/CEST changes,
+# independent of the server's own time zone.
+OnCalendar=*-*-* 00:00:01 Europe/Berlin
+# Default accuracy is 1 minute - force (near) exact firing.
+AccuracySec=1ms
+RandomizedDelaySec=0
+# If the machine was off at midnight, run once at boot (still targets today+2).
+Persistent=true
+Unit=gym-booker.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,14 @@
+{"ts": "2026-11-26T00:26:06.159+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "run.start", "version": "1.0.0", "pid": 4529, "target_date": "2026-11-28", "preferred": "19:00", "fallback": "20:30", "dry_run": false, "prewarm": false, "execution_time": "2026-11-26T00:26:06.158+01:00"}
+{"ts": "2026-11-26T00:26:06.163+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "attempt.start", "attempt": 1}
+{"ts": "2026-11-26T00:26:06.741+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "browser.launched", "ms": 577, "headless": true, "channel": "chrome", "persistent": false}
+{"ts": "2026-11-26T00:26:06.832+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "page.loaded", "ms": 90, "reload": false, "status": 200}
+{"ts": "2026-11-26T00:26:06.837+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "release.detected", "polls": 0, "slots": ["08:30", "10:00", "11:30", "13:00", "14:30", "16:00", "17:30", "20:30"]}
+{"ts": "2026-11-26T00:26:06.837+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "slot.selected", "time": "20:30", "fallback": true, "data_date_time": 1795894200000}
+{"ts": "2026-11-26T00:26:06.917+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "dialog.validated", "date": "2026-11-28", "time": "20:30"}
+{"ts": "2026-11-26T00:26:07.047+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "form.filled", "email": "t***@gmail.com", "fields": 4}
+{"ts": "2026-11-26T00:26:07.048+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "booking.claimed", "time": "20:30"}
+{"ts": "2026-11-26T00:26:07.077+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "booking.click"}
+{"ts": "2026-11-26T00:26:07.402+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "booking.outcome", "outcome": "CONFIRMED", "reason": "confirmation shown", "elapsed_ms": 354}
+{"ts": "2026-11-26T00:26:07.458+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "artifact.screenshot", "file": "20261126-002607-cd0256541563-confirmation.png"}
+{"ts": "2026-11-26T00:26:07.459+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "booking.confirmed", "time": "20:30", "fallback": true, "reference": "LOCAL-20261128-2030-CD0256"}
+{"ts": "2026-11-26T00:26:07.569+01:00", "level": "INFO", "run_id": "cd0256541563", "event": "run.finish", "status": "SUCCESS", "booked_time": "20:30", "fallback_used": true, "reference": "LOCAL-20261128-2030-CD0256", "error": null, "ms": 1410}
