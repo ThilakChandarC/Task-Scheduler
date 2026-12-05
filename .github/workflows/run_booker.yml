@@ -21,6 +21,12 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Create config.toml
+        env:
+          CONFIG_TOML: ${{ secrets.CONFIG_TOML }}
+        run: |
+          printf '%s' "$CONFIG_TOML" > config.toml
+
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
