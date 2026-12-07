@@ -124,8 +124,8 @@ jobs:
           url = "${BOOKING_URL}"
           timezone = "Europe/Berlin"
           days_ahead = 2
-          preferred_time = "19:00"
-          fallback_time = "20:30"
+          preferred_time = "17:30"
+          fallback_time = "19:00"
           release_poll_seconds = 120
           prewarm_max_wait_seconds = 600
 
